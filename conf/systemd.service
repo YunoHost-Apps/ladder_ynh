@@ -1,6 +1,7 @@
 [Unit]
 Description=Ladder: Paywall Remover
 After=network.target
+StartLimitIntervalSec=0
 
 [Service]
 Type=simple
@@ -10,6 +11,9 @@ WorkingDirectory=__INSTALL_DIR__/
 ExecStart=__INSTALL_DIR__/ladder -r __RULESET__ -p __PORT__
 StandardOutput=append:/var/log/__APP__/__APP__.log
 StandardError=inherit
+
+Restart=always
+RestartSec=10s
 
 # Sandboxing options to harden security
 # Depending on specificities of your service/app, you may need to tweak these

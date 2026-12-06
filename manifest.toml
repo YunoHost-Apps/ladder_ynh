@@ -7,7 +7,7 @@ name = "Ladder"
 description.en = "Bypass paywalls as 12ft.io does"
 description.fr = "Contourner les paywall comme le fait 12ft.io"
 
-version = "0.0.23~ynh1"
+version = "0.0.23~ynh2"
 
 maintainers = ["Gildas-GH"]
 
@@ -16,7 +16,7 @@ license = "GPL-3.0-only"
 code = "https://github.com/everywall/ladder"
 
 [integration]
-yunohost = ">= 12.1.17"
+yunohost = ">= 12.1.38"
 helpers_version = "2.1"
 architectures = ["amd64", "i386", "arm64"]
 multi_instance = true
@@ -56,7 +56,7 @@ ram.runtime = "20M"
         arm64.url = "https://github.com/everywall/ladder/releases/download/v0.0.23/ladder_linux_arm64.tar.gz"
         arm64.sha256 = "2fe3334ba017ccff4114bfe210895fb12a05dcb1d0c81a7d8e56182adb002858"
         in_subdir = false
-        
+
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset.i386 = "^ladder_linux_386.tar.gz$"
         autoupdate.asset.amd64 = "^ladder_linux_amd64.tar.gz$"
